@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* UMCine 기본 배경과 글자색 */
+body {
+  background-color: #f5f6f8;
+  color: #111;
+  font-family:
+    "Pretendard", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", sans-serif;
+}
