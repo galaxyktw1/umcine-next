@@ -30,7 +30,7 @@ export function MovieListPage() {
 
   return (
     <section>
-      <h1 className="mb-5 text-[28px] font-extrabold">영화 목록</h1>
+      <h1 className="mb-5 text-[28px] font-extrabold">지금 인기 있는 영화</h1>
 
       {moviesQuery.isPending ? (
         <p className="py-20 text-center text-gray-500">
